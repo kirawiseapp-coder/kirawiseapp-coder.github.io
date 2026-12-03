@@ -1,0 +1,40 @@
+# KiraWise
+
+> KiraWise is a budgeting app for Android, made for people who earn and spend in Malaysian ringgit (RM). It shows what is really left to spend this month once fixed bills and instalments are paid, and it also splits bills item by item, plans savings goals, scans receipts and keeps the accounts of a trip with friends.
+
+- Full name on Google Play: KiraWise: Budget & Bill Split
+- Package: com.kirawise.app
+- Platform: Android 7.0 or later, phones and tablets. There is no iPhone version.
+- Price: free to use, no ads. KiraWise Plus is an optional subscription through Google Play, monthly or yearly.
+- Languages: English and Simplified Chinese.
+- Made in Malaysia. Contact: kirawise.app@gmail.com
+
+## What it does
+
+- One figure for the month: income, less fixed bills and instalments, less what has been spent. Home, the Dashboard and the home-screen widget quote the same number.
+- Savings goals: works out what a goal needs per month, compares it with real income, bills and spending, and says whether it fits (green fits, amber is tight, red does not).
+- Bill splitting: tap who ordered what; service charge and SST are included; every share is exact to the cent; only the user's own share goes into their records.
+- Receipt scanning: reads the items off a photo on the phone, checks them against the printed total, and flags prices it is unsure of. Receipts printed in Japanese, Korean or Chinese can be read when that currency is picked.
+- Trips with friends in other currencies: each receipt is entered in the currency it was paid in and converted to ringgit; the app shows what the trip cost, the user's share and who still owes them.
+- Entries from payment notifications: the user chooses which apps' payment notifications KiraWise may read; nothing is recorded until the user confirms it.
+- Reminders before a bill or card is due.
+- Prices shown as hours of work, from the user's hourly pay.
+- A file of the user's records with instructions for an AI chat; the user chooses where it goes.
+- Backups that can be restored on another phone.
+
+## What it does not do
+
+- It does not sign in to any bank or e-wallet.
+- It shows no ads.
+- It gives no financial or investment advice.
+
+## Data
+
+What the user types stays on the device and is never uploaded, with one exception: if online exchange rates are turned on, a foreign purchase's currency and date are sent to Malaysia's central bank for its rate. Receipt photos and transfer screenshots are read on the phone and never uploaded. The app goes online to check a Plus purchase with Google Play and the purchase service KiraWise uses. The privacy policy is the full account.
+
+## Links
+
+- [Website (English)](https://kirawiseapp-coder.github.io/)
+- [Website (Chinese)](https://kirawiseapp-coder.github.io/zh/)
+- [Google Play](https://play.google.com/store/apps/details?id=com.kirawise.app)
+- [Privacy policy](https://kirawiseapp-coder.github.io/privacy-policy.html)
