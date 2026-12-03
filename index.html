@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KiraWise: budgeting and bill-splitting app for Malaysia (Android)</title>
+<meta name="description" content="KiraWise is a free Android budgeting app for Malaysia. See what is really left to spend this month, split bills item by item, plan savings goals, scan receipts and settle trips with friends.">
+<link rel="canonical" href="https://kirawiseapp-coder.github.io/">
+<link rel="alternate" hreflang="en" href="https://kirawiseapp-coder.github.io/">
+<link rel="alternate" hreflang="zh-Hans" href="https://kirawiseapp-coder.github.io/zh/">
+<link rel="alternate" hreflang="x-default" href="https://kirawiseapp-coder.github.io/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#fbf7f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1014" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KiraWise">
+<meta property="og:title" content="KiraWise: know what is really left to spend this month">
+<meta property="og:description" content="A free Android budgeting app for Malaysia: what is left after the bills, bill splitting, savings goals, receipt scanning and trips with friends.">
+<meta property="og:url" content="https://kirawiseapp-coder.github.io/">
+<meta property="og:image" content="https://kirawiseapp-coder.github.io/assets/share-card.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://kirawiseapp-coder.github.io/#org",
+      "name": "KiraWise",
+      "url": "https://kirawiseapp-coder.github.io/",
+      "logo": "https://kirawiseapp-coder.github.io/assets/icon-512.png",
+      "email": "kirawise.app@gmail.com",
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.kirawise.app",
+        "https://www.youtube.com/@kirawiseapp"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://kirawiseapp-coder.github.io/#app",
+      "name": "KiraWise",
+      "alternateName": "KiraWise: Budget & Bill Split",
+      "description": "KiraWise is a budgeting app for Android, made for people who earn and spend in Malaysian ringgit. It shows what is really left to spend this month once fixed bills and instalments are paid, and it also splits bills item by item, plans savings goals, scans receipts and keeps the accounts of a trip with friends.",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Budgeting, expense tracking, bill splitting",
+      "operatingSystem": "Android 7.0 or later",
+      "softwareVersion": "2.0.0",
+      "inLanguage": ["en", "zh-Hans"],
+      "url": "https://kirawiseapp-coder.github.io/",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.kirawise.app",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.kirawise.app",
+      "image": "https://kirawiseapp-coder.github.io/assets/icon-512.png",
+      "screenshot": [
+        "https://kirawiseapp-coder.github.io/assets/shot-home.webp",
+        "https://kirawiseapp-coder.github.io/assets/shot-goals.webp",
+        "https://kirawiseapp-coder.github.io/assets/shot-split.webp",
+        "https://kirawiseapp-coder.github.io/assets/shot-trip.webp"
+      ],
+      "featureList": [
+        "One figure for what is left to spend this month, after fixed bills and instalments",
+        "Savings goals graded against real income, bills and spending",
+        "Bill splitting item by item, with service charge and SST",
+        "Receipt scanning, checked against the printed total",
+        "Trips with friends in other currencies, converted to ringgit",
+        "Entries offered from the payment notifications of apps you choose",
+        "Reminders before a bill or card is due",
+        "Prices shown as hours of work",
+        "Home-screen widget",
+        "Backup file you can restore on another phone"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "MYR",
+        "description": "Free to use. KiraWise Plus is an optional subscription through Google Play."
+      },
+      "publisher": { "@id": "https://kirawiseapp-coder.github.io/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is KiraWise?",
+          "acceptedAnswer": { "@type": "Answer", "text": "KiraWise is a budgeting app for Android, made for people who earn and spend in Malaysian ringgit. It shows what is really left to spend this month once fixed bills and instalments are paid, and it also splits bills, plans savings goals, scans receipts and keeps the accounts of a trip with friends." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is KiraWise free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Budgets, goals, bill splitting, trips, backups and typing a receipt in by hand are free, with a daily allowance of receipt scans and of entries from payment notifications, and one export a day for an AI chat. KiraWise Plus is an optional subscription through Google Play that lifts those limits and adds a spreadsheet export. There are no ads." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I get KiraWise?",
+          "acceptedAnswer": { "@type": "Answer", "text": "On Google Play, for phones and tablets running Android 7.0 or later. Search for KiraWise, or use the link on this page." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there an iPhone version?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Not at the moment. KiraWise is an Android app." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does KiraWise connect to my bank account?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. KiraWise never signs in to a bank or an e-wallet. You enter what you spend, scan a receipt, or, if you turn it on, let KiraWise read the payment notifications of the apps you choose and confirm each payment yourself." }
+        },
+        {
+          "@type": "Question",
+          "name": "How does bill splitting work?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Add the items on the receipt, or scan it, and tap who ordered what. KiraWise adds service charge and SST, works out every share to the cent, and saves only your own share to your records." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use KiraWise on a trip abroad?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Make a trip, add your friends and enter each receipt in the currency it was paid in. KiraWise converts it to ringgit and shows what the trip cost, your own share and who still owes you." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does KiraWise speak?",
+          "acceptedAnswer": { "@type": "Answer", "text": "English and Simplified Chinese. It follows your phone's language, and you can change it in Settings." }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to what I enter?",
+          "acceptedAnswer": { "@type": "Answer", "text": "What you type stays on your device and is never uploaded, with one exception: if you turn online exchange rates on, a foreign purchase's currency and date are sent to Malaysia's central bank for its rate. Receipt photos and transfer screenshots are read on your phone and never uploaded. The app goes online to check a Plus purchase with Google Play and the purchase service KiraWise uses. The privacy policy has the details." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap top">
+  <a class="brand" href="/"><img src="/assets/icon-192.png" alt="" width="36" height="36">KiraWise</a>
+  <nav aria-label="Sections">
+    <a href="#features">Features</a>
+    <a href="#plus">Free and Plus</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <a class="lang" href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+</header>
+
+<main id="main">
+
+<div class="wrap hero">
+  <div>
+    <span class="eyebrow">Budgeting app for Malaysia · Android</span>
+    <h1>Know what is really left to spend this month.</h1>
+    <p class="lead"><strong>KiraWise is a free budgeting app for Android, made for Malaysia.</strong> It takes your income, takes off your fixed bills and instalments and what you have spent, and shows the one figure that is left. It also splits bills item by item, plans savings goals, scans receipts and settles trips with friends.</p>
+    <div class="sum" role="img" aria-label="Income, less fixed bills, less what you have spent, equals what is left">
+      <span>Income</span><b>−</b><span>Fixed bills</span><b>−</b><span>Spent</span><b>=</b><span class="left">What is left</span>
+    </div>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.kirawise.app">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+        Get it on Google Play
+      </a>
+      <a class="btn quiet" href="#features">See what it does</a>
+    </div>
+  </div>
+  <div class="phone"><img src="/assets/shot-home.webp" width="540" height="1154" alt="KiraWise home screen: RM 2,961.80 available this month, 18% of the budget used, a trip with money still to collect, and buttons to split a bill or add an expense"></div>
+</div>
+
+<div class="wrap">
+  <dl class="facts">
+    <div><dt>Platform</dt><dd>Android 7.0 or later, phones and tablets</dd></div>
+    <div><dt>Price</dt><dd>Free, with an optional Plus subscription</dd></div>
+    <div><dt>Currency</dt><dd>Ringgit (RM), other currencies on trips</dd></div>
+    <div><dt>Languages</dt><dd>English and 中文</dd></div>
+    <div><dt>Ads</dt><dd>None</dd></div>
+  </dl>
+</div>
+
+<section class="wrap" id="features">
+  <p class="kicker">What it does</p>
+  <h2>Built around the decision you are about to make</h2>
+  <p class="intro">Most budgeting apps tell you what you already spent. KiraWise answers the question before it: once the bills are paid, how much is there?</p>
+
+  <div class="feature">
+    <div class="phone"><img loading="lazy" src="/assets/shot-goals.webp" width="540" height="1154" alt="KiraWise goals screen: a Japan trip goal of RM 8,000 marked Achievable, with RM 533.34 to save each month over 9 months"></div>
+    <div>
+      <h3>Goals that tell the truth</h3>
+      <p>Set what you want and when. KiraWise works out what that needs per month, compares it with your real income, bills and spending, and says plainly whether it fits.</p>
+      <ul>
+        <li>Green fits, amber is tight, red does not.</li>
+        <li>The plan shows what to save each month and how long it takes.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="phone"><img loading="lazy" src="/assets/shot-split.webp" width="540" height="1154" alt="KiraWise bill split: receipt items each assigned to a person, with service charge at 10% and SST at 6%"></div>
+    <div>
+      <h3>Split bills fairly</h3>
+      <p>Tap who ordered what and KiraWise handles the rest, service charge and SST included. Every share is exact to the cent, and only your own goes into your records.</p>
+      <ul>
+        <li>Share one dish among only some of you.</li>
+        <li>Pick a screenshot of a friend's transfer and KiraWise offers to mark their share paid.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="phone"><img loading="lazy" src="/assets/shot-scan.webp" width="540" height="1154" alt="KiraWise receipt scan: five items read from a photo, the total matching the receipt at RM 37.00"></div>
+    <div>
+      <h3>Scan a receipt</h3>
+      <p>Hold the + button to scan. KiraWise reads the items off the photo, checks them against the printed total and flags any price it is unsure of.</p>
+      <ul>
+        <li>Receipts printed in Japanese, Korean or Chinese too, when you pick that currency.</li>
+        <li>The photo is read on your phone.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="phone"><img loading="lazy" src="/assets/shot-trip.webp" width="540" height="1154" alt="KiraWise trip screen for Tokyo: JPY 20,060 spent, about RM 513.54, with one friend repaid and another still owing"></div>
+    <div>
+      <h3>Trips with friends, in other currencies</h3>
+      <p>Make a trip, add your friends and enter each receipt in the currency it was paid in. KiraWise converts it to ringgit and shows what the trip cost, your own share and who still owes you.</p>
+      <ul>
+        <li>Mark friends repaid, then share a summary with how to pay you back.</li>
+        <li>Rates: one you type, an approximate one built in, or online if you turn it on.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="phone"><img loading="lazy" src="/assets/shot-dash.webp" width="540" height="1154" alt="KiraWise dashboard: income, spending, the monthly budget with RM 3,210.40 left, and spending by category"></div>
+    <div>
+      <h3>See where the month went</h3>
+      <p>The Dashboard sets income, fixed bills and every category side by side, and quotes the same figure as Home. Type in the pay that actually arrived and the budget follows it, not the plan.</p>
+    </div>
+  </div>
+
+  <div class="feature">
+    <div class="phone"><img loading="lazy" src="/assets/shot-flow.webp" width="540" height="1154" alt="KiraWise money flow: this month's income, then fixed bills such as instalments, insurance and internet, then what is left"></div>
+    <div>
+      <h3>Follow the money</h3>
+      <p>Money flow walks through the month from the day your pay lands: what came in, what the fixed bills took, what you recorded, and what is left at the end.</p>
+    </div>
+  </div>
+
+  <div class="more">
+    <article>
+      <h3>Payments logged as you make them</h3>
+      <p>Choose the apps whose payment notifications KiraWise may read, and it offers to log each payment. Nothing is recorded until you confirm it.</p>
+    </article>
+    <article>
+      <h3>Reminders</h3>
+      <p>Be told days before a bill or card is due, at the hour you choose.</p>
+    </article>
+    <article>
+      <h3>Prices in hours of your life</h3>
+      <p>Enter your hourly pay and every price gains a second number: how long you work for it.</p>
+    </article>
+    <article>
+      <h3>A file for your AI chat</h3>
+      <p>Share or copy your records as a file with instructions for an AI chat. KiraWise sends nothing; you choose where it goes.</p>
+    </article>
+    <article>
+      <h3>Home-screen widget</h3>
+      <p>The figure that is left, on your home screen, with a + for quick add.</p>
+    </article>
+    <article>
+      <h3>Slacking off on the clock</h3>
+      <p>Start the timer when you take a break at work and see what it was paid at your hourly rate. For fun: it never touches your budget.</p>
+    </article>
+  </div>
+</section>
+
+<section class="wrap" id="plus">
+  <p class="kicker">What it costs</p>
+  <h2>Free, with Plus if you want more</h2>
+  <div class="plans">
+    <article>
+      <h3>Free</h3>
+      <ul>
+        <li>Budgets, goals, bill splitting and trips</li>
+        <li>Typing a receipt in by hand</li>
+        <li>Making and restoring a backup</li>
+        <li>A daily allowance of receipt and screenshot scans</li>
+        <li>A daily allowance of entries from payment notifications</li>
+        <li>One export a day of your records for an AI chat</li>
+      </ul>
+    </article>
+    <article class="plus">
+      <h3>KiraWise Plus</h3>
+      <p>An optional subscription through Google Play, monthly or yearly. The price is shown in the app before you buy, and you can cancel in Google Play at any time.</p>
+      <ul>
+        <li>As many scans as you like</li>
+        <li>As many entries from payment notifications as you like</li>
+        <li>Exports for an AI chat as often as you like</li>
+        <li>A spreadsheet export of your transactions</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="wrap" id="privacy">
+  <p class="kicker">Your data</p>
+  <h2>What stays, what leaves</h2>
+  <div class="privacy">
+    <div>
+      <h3>What you type</h3>
+      <p>Stays on your device and is never uploaded, with one exception: if you turn online exchange rates on, a foreign purchase's currency and date are sent to Malaysia's central bank for its rate.</p>
+    </div>
+    <div>
+      <h3>Photos and screenshots</h3>
+      <p>Receipt photos and transfer screenshots are read on your phone and never uploaded. From a screenshot KiraWise keeps the amount, the date and who it was with, never account or card numbers.</p>
+    </div>
+    <div>
+      <h3>Payment notifications</h3>
+      <p>Reading them is optional and off until you turn it on. You pick the apps, and what KiraWise reads stays on your phone.</p>
+    </div>
+    <div>
+      <h3>When the app goes online</h3>
+      <p>For Plus. It checks with Google Play and the purchase service KiraWise uses, sending a random ID made on the phone, technical details such as the phone's model and software versions, its internet address and, if you bought Plus, Google Play's record of that purchase. Google's text recognizer and billing library, and the purchase service's library, may send diagnostics of their own. None of them is given anything you entered.</p>
+    </div>
+  </div>
+  <p class="note">This is a summary. The <a href="/privacy-policy.html">privacy policy</a> is the full account.</p>
+</section>
+
+<section class="wrap" id="questions">
+  <p class="kicker">Questions</p>
+  <h2>Asked about KiraWise</h2>
+  <div class="faq">
+    <details open>
+      <summary>What is KiraWise?</summary>
+      <p>KiraWise is a budgeting app for Android, made for people who earn and spend in Malaysian ringgit. It shows what is really left to spend this month once fixed bills and instalments are paid, and it also splits bills, plans savings goals, scans receipts and keeps the accounts of a trip with friends.</p>
+    </details>
+    <details>
+      <summary>Is KiraWise free?</summary>
+      <p>Yes. Budgets, goals, bill splitting, trips, backups and typing a receipt in by hand are free, with a daily allowance of receipt scans and of entries from payment notifications, and one export a day for an AI chat. KiraWise Plus is an optional subscription through Google Play that lifts those limits and adds a spreadsheet export. There are no ads.</p>
+    </details>
+    <details>
+      <summary>Where can I get KiraWise?</summary>
+      <p>On <a href="https://play.google.com/store/apps/details?id=com.kirawise.app">Google Play</a>, for phones and tablets running Android 7.0 or later. Search for KiraWise, or use the link on this page.</p>
+    </details>
+    <details>
+      <summary>Is there an iPhone version?</summary>
+      <p>Not at the moment. KiraWise is an Android app.</p>
+    </details>
+    <details>
+      <summary>Does KiraWise connect to my bank account?</summary>
+      <p>No. KiraWise never signs in to a bank or an e-wallet. You enter what you spend, scan a receipt, or, if you turn it on, let KiraWise read the payment notifications of the apps you choose and confirm each payment yourself.</p>
+    </details>
+    <details>
+      <summary>How does bill splitting work?</summary>
+      <p>Add the items on the receipt, or scan it, and tap who ordered what. KiraWise adds service charge and SST, works out every share to the cent, and saves only your own share to your records.</p>
+    </details>
+    <details>
+      <summary>Can I use KiraWise on a trip abroad?</summary>
+      <p>Yes. Make a trip, add your friends and enter each receipt in the currency it was paid in. KiraWise converts it to ringgit and shows what the trip cost, your own share and who still owes you.</p>
+    </details>
+    <details>
+      <summary>Which languages does KiraWise speak?</summary>
+      <p>English and Simplified Chinese. It follows your phone's language, and you can change it in Settings.</p>
+    </details>
+    <details>
+      <summary>What happens to what I enter?</summary>
+      <p>What you type stays on your device and is never uploaded, with one exception: if you turn online exchange rates on, a foreign purchase's currency and date are sent to Malaysia's central bank for its rate. Receipt photos and transfer screenshots are read on your phone and never uploaded. The app goes online to check a Plus purchase with Google Play and the purchase service KiraWise uses. The <a href="/privacy-policy.html">privacy policy</a> has the details.</p>
+    </details>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="closing">
+    <h2>See the figure for your own month</h2>
+    <p>Enter your pay and your fixed bills, and KiraWise shows what is left.</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.kirawise.app">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>
+        Get it on Google Play
+      </a>
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer class="wrap">
+  <span>KiraWise · made in Malaysia</span>
+  <a href="mailto:kirawise.app@gmail.com">kirawise.app@gmail.com</a>
+  <a href="/privacy-policy.html">Privacy policy</a>
+  <a href="https://www.youtube.com/@kirawiseapp">YouTube</a>
+  <a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+</footer>
+
+</body>
+</html>
