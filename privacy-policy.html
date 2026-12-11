@@ -34,7 +34,7 @@
 <body>
 
 <h1>KiraWise Privacy Policy</h1>
-<p class="date">Effective date: 3 December 2026</p>
+<p class="date">Effective date: 11 December 2026</p>
 <p>This policy covers every version of KiraWise, test builds on Google Play
 included. Version 1 has no internet permission and sends nothing; version
 2.0 and later go online only for what this policy describes.</p>
@@ -130,6 +130,13 @@ storage on your device, most of it in one database file:</p>
   list is undone; as soon as KiraWise sees that something done since would
   stop the undo, such as changing or deleting one of those records yourself,
   or deleting an account they were in; when another list is done; or when
+  you restore a backup. It is never put in a backup or any export.</li>
+  <li>after you have imported records from a spreadsheet file (see Backups and
+  exports you make yourself), a small record of that import: when it was done,
+  how many records it added and their internal numbers, and which categories
+  and accounts it made or showed again, with none of what the records say, so
+  that the last import can be undone. Only the latest import's record is kept.
+  It goes when that import is undone, when you import another file, or when
   you restore a backup. It is never put in a backup or any export.</li>
   <li>what you have entered in a transaction, in quick add or in Add Item and
   not yet saved, so that it is still there if the app is closed before you
@@ -414,6 +421,16 @@ by you under <strong>Settings &rarr; Apps &rarr; KiraWise &rarr; Storage
 with its contents. To read it, Android's file picker hands KiraWise a copy of
 the file, which KiraWise deletes once it has read it, whether or not it could
 be restored.</p>
+<p>Importing reads a spreadsheet or CSV file of records from another app: you
+pick it in Settings, or share it to KiraWise from the other app. When a file
+is shared in, Android lets KiraWise read that one file, and only while
+KiraWise copies it. KiraWise copies it
+into its private cache, reads it on the phone and deletes the copy once it has
+read it, whether or not anything could be imported; a copy left behind when
+Android closes KiraWise first is deleted at a later start, once an hour old.
+A file you pick in Settings comes the same way as a backup does, and its copy
+goes the same way. Nothing in the file is sent anywhere. The records are added
+to yours and none is replaced; the last import can be undone.</p>
 <p>You can also paste an AI's reply back, in the same place: KiraWise reads
 the clipboard only when you tap Paste, shows every change, and makes none
 until you confirm. If the reply has mistakes, KiraWise can copy a list of
@@ -665,7 +682,7 @@ before any of it leaves your phone.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: kirawise.app@gmail.com</p>
 
-<footer>KiraWise &middot; Effective 3 December 2026</footer>
+<footer>KiraWise &middot; Effective 11 December 2026</footer>
 
 </body>
 </html>
