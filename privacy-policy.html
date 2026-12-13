@@ -34,7 +34,7 @@
 <body>
 
 <h1>KiraWise Privacy Policy</h1>
-<p class="date">Effective date: 12 December 2026</p>
+<p class="date">Effective date: 13 December 2026</p>
 <p>This policy covers every version of KiraWise, test builds on Google Play
 included. Version 1 has no internet permission and sends nothing; version
 2.0 and later go online only for what this policy describes.</p>
@@ -57,6 +57,10 @@ included. Version 1 has no internet permission and sends nothing; version
   and Google Play's billing library may send to Google; and, only if you turn
   it on, asking Bank Negara Malaysia for an exchange rate. None of it carries
   anything you entered, apart from that exchange-rate request: the currency and date of the receipt or expense it is for.</p>
+  <p>When it starts, the app also asks Google Play, on the phone, whether a law
+  where you are has apps ask for the age range of the person using them, and
+  only where one does, for that range (see Your age range). Nothing you entered
+  is part of the question, and the answer is not saved or sent on.</p>
   <p>Should a later version add an optional account for backing up your data,
   this policy will be updated and published before that version is
   released.</p>
@@ -576,7 +580,8 @@ Play's billing
 library and RevenueCat's library (above).</p>
 <p>Most of them are open source. These are not: ML Kit; Google Play's billing
 library, which takes the payment for Plus; Google's Block Store (see KiraWise
-Plus); the parts of Google Play services these and RevenueCat's library rely
+Plus); Google Play's age signals library, which puts the question described
+under Your age range to Google Play; the parts of Google Play services these and RevenueCat's library rely
 on; and Amazon's Appstore
 billing library, which RevenueCat's library brings with it and which KiraWise
 never uses: Plus is sold through Google Play alone, and the part of Amazon's
@@ -609,16 +614,44 @@ country and language set on it, and the app's build number.</p>
 <p>That sender looks at the phone's network connection before it sends, and
 KiraWise does not have the permission that allows it, so it may in fact send
 nothing. This policy describes it as if it does.</p>
-<p>The rest &mdash; every library but ML Kit, Google Play's billing library
-and RevenueCat's, with the Block Store it uses &mdash; run entirely on your
-phone and collect nothing about you through KiraWise.</p>
+<p>Google Play's age signals library sends nothing itself. It hands the question
+to the Google Play Store app on the phone and hands back the answer, and by
+Google's account the library collects no data. What the Play Store app does to
+answer is Google Play's.</p>
+<p>The rest &mdash; every library but ML Kit, Google Play's billing library, Google
+Play's age signals library and RevenueCat's, with the Block Store it uses &mdash;
+run entirely on your phone and collect nothing about you through KiraWise.</p>
 <p>With online exchange rates on, KiraWise also asks Bank Negara Malaysia for
 its published rates, through the app's own network code and no library of the
 bank's (see Exchange rates).</p>
 
 <h2>Children</h2>
 <p>KiraWise is a budgeting tool for adults. It is not directed at anyone under
-18, and it does not knowingly collect information from children.</p>
+18, and it does not ask anyone their age. Where the law described under Your
+age range applies, Google Play may tell the app that the person using it is
+under 18. KiraWise does not at present work differently for them: what this
+policy says is stored, sent and not done is the same for every user.</p>
+
+<h2>Your age range</h2>
+<p>Some places have a law that says an app must ask the app store for the age
+range of the person using it: California from 1 January 2027, and others that
+Google Play lists. KiraWise is offered in those places, so it asks.</p>
+<p>Each time KiraWise starts, it asks Google Play one thing: whether such a law
+applies to you. For nearly everyone, Malaysia included, the answer is no.
+Nothing more is asked, nothing appears, and nothing changes.</p>
+<p>Only where the answer is yes does KiraWise ask Google Play for your age range,
+such as 13 to 15, or 18 and over. Google Play answers from what it knows, and
+it may first show a screen of its own asking whether to share it. That screen
+is Google Play's, and so is whatever Google Play does to work out an age.
+From the answer KiraWise reads the range and nothing else. The answer can also
+say how the age was established and, for a child's supervised account, carry
+an install identifier and whether a parent approved a change; KiraWise reads
+and keeps none of that.</p>
+<p>The range is kept only in the app's memory, and is gone when Android ends the
+app. It is not saved on your phone, not put in a backup or an export, not
+written to a log, and not sent to us or to anyone else. It is not used for
+advertising, marketing, profiling or analytics. KiraWise does not at present
+do anything differently for any age.</p>
 
 <h2>Deleting your data</h2>
 <p>Because KiraWise keeps your data only on your device, you control it
@@ -692,7 +725,7 @@ before any of it leaves your phone.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: kirawise.app@gmail.com</p>
 
-<footer>KiraWise &middot; Effective 12 December 2026</footer>
+<footer>KiraWise &middot; Effective 13 December 2026</footer>
 
 </body>
 </html>
