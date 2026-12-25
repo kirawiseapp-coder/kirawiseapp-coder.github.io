@@ -34,7 +34,7 @@
 <body>
 
 <h1>KiraWise Privacy Policy</h1>
-<p class="date">Effective date: 20 December 2026</p>
+<p class="date">Effective date: 25 December 2026</p>
 <p>This policy covers every version of KiraWise, test builds on Google Play
 included. Version 1 has no internet permission and sends nothing; version
 2.0 and later go online only for what this policy describes.</p>
@@ -86,9 +86,16 @@ storage on your device, most of it in one database file:</p>
   <li>transfers you record between your own accounts: the two accounts, the
   amount, the day and a note</li>
   <li>bill splits: the items on the receipt, each person&rsquo;s name, who
-  paid the bill (you or one of them), how much each of the others owes,
-  whether they have paid it back, and which of your accounts the money went
-  into; and the names you used last, ready for the next split</li>
+  paid the bill (you or one of them) and which of your accounts it was paid
+  from, how much each of the others owes, whether they have paid it back, and
+  which of your accounts the money went into; the names you used last, ready
+  for the next split; if you undo a mark that somebody has paid, the time
+  and the account it had, to offer them when you mark that person again; and,
+  if you delete a split and your balances stay as they are, how much it had
+  moved in each account and when the bill was paid, in case the same receipt is still open
+  in Add Item and you save it again. That goes when you do, or the next time
+  you open Add Item after restarting KiraWise without that receipt in it; the days
+  and amounts stay in the account's own list (see Deleting your data)</li>
   <li>for a bill split or an expense in another currency: the currency, its amounts in that
   currency, the exchange rate it was converted at and where that rate came
   from (the app's approximate rate, one you typed, or Bank Negara Malaysia's,
@@ -120,9 +127,12 @@ storage on your device, most of it in one database file:</p>
   notifications were read, kept and left out (numbers only), and the account
   you last added one of its payments to, to suggest it next time</li>
   <li>if you file a payment from a notification into a Put away destination:
-  which destination, the amount, the month and the payee's name; and, for each
-  payee name, where you filed the last payment (a destination or a category)
-  and any note you wrote for it, to suggest them next time; all on your phone</li>
+  which destination, the amount, the month and the payee's name; all on your
+  phone</li>
+  <li>if you file a payment from a notification there, or add one to your
+  records as spending or income: for each name you paid or were paid by, where
+  the last one went (that destination or a category) and any note you wrote for
+  it, to suggest them next time; all on your phone</li>
   <li>if you use the slack-off timer, each run: when it started and ended,
   and what it came to at your hourly rate</li>
   <li>if you set reminders: for a fixed bill, how many days before its due day
@@ -142,9 +152,14 @@ storage on your device, most of it in one database file:</p>
   <li>after you have imported records from a spreadsheet file (see Backups and
   exports you make yourself), a small record of that import: when it was done,
   how many records it added and their internal numbers, and which categories
-  and accounts it made or showed again, with none of what the records say, so
-  that the last import can be undone. Only the latest import's record is kept.
-  It goes when that import is undone, when you import another file, or when
+  and accounts it made or showed again, so that the last import can be undone;
+  and, when you had entered no pay or bills yet, the category the file gave
+  each record. Nothing else the records say is in it. Only the latest import's
+  record is kept, and until you have finished or skipped the questions KiraWise
+  asks at first, also those of the imports before it, so that pay and bills you
+  enter there are not counted twice.
+  It goes when that import is undone, when you import another file (one made
+  before those first questions, once you have finished or skipped them), or when
   you restore a backup. It is never put in a backup or any export.</li>
   <li>what you have entered in a transaction, in quick add or in Add Item and
   not yet saved, so that it is still there if the app is closed before you
@@ -165,7 +180,8 @@ storage on your device, most of it in one database file:</p>
 </ul>
 <p>Android keeps this storage private to the app. Other apps cannot read it.</p>
 <p>If you add a KiraWise widget to your home screen, it shows its figure there
-(how much this month has left, or the timer and when it started), where anyone
+(how much this month has left, the timer and when it started, or the names and
+amounts of your quick spends), where anyone
 who can see your home screen can read it; remove the widget to stop that.
 Copying a bill split's summary puts on the phone's clipboard a line for each
 person with their share, labelled with the items they had (or with their name,
@@ -247,10 +263,11 @@ no photos permission.</p>
 put on the page for you to check, and like anything typed there it is kept
 as an unsaved draft until you save or discard it (see What KiraWise stores).
 Saved as a record, it
-keeps the amount, the date and the other party's name (the merchant, the
+keeps the amount, the date and time and the other party's name (the merchant, the
 person you paid, or the person who paid you), and for a card payment in
 another currency that amount too, in the record's note. Used to mark a friend
-as paid, it keeps nothing of the screenshot. Either way the fingerprint above
+as paid, it keeps the date and time the money came and nothing else of the
+screenshot. Either way the fingerprint above
 is kept. Account numbers, card digits, balances and the transaction reference
 shown on it are not kept.</p>
 <p>The copy the picker made of the screenshot in the app's storage is deleted
@@ -293,12 +310,15 @@ reference number or a card's last digits the app mentions. With them it keeps
 which app sent it, when it arrived and the identifier Android gives it. It
 stays in a private file on your phone, is shown only to you, to confirm, and
 is not sent anywhere. Nothing is added to your records until you say so.</p>
-<p>When you file a payment into a Put away destination, KiraWise keeps which
-destination, the amount, the month and the payee's name, and it remembers, per
-payee name, where you filed the last payment (that destination, or the category
-you added it under) and any note you wrote for it, to suggest them next time.
-For each app it also remembers the account you last added one of its payments
-to, and suggests that account for its next one. All of it stays on your
+<p>A record or a transfer you make from a notification keeps the time it arrived.
+When you file a payment into a Put away destination, KiraWise keeps which
+destination, the amount, the month and the payee's name. When you file a
+payment there, or add one to your records as spending or income, it also
+remembers, for each name you paid and each name money came from, where the last
+one went (that destination, or the category you added it under) and any note you
+wrote for it, to suggest them next time; the names stay when you delete the
+record. For each app it also remembers the account you last added one of its
+payments to, and suggests that account for its next one. All of it stays on your
 phone.</p>
 <p>When you mark money that came in as a friend paying you back, the shares you
 tick on your saved receipts are marked as paid back, into the account you
@@ -685,7 +705,13 @@ and the share sheet's copy of the last file shared (see Backups and exports
 you make yourself); and, for a bill split, or the share of one, that you
 delete, the names of its people, among the names kept for your next split, and
 what Add Item still held of it unsaved, if the app was closed on that page
-(until it is saved or discarded). KiraWise keeps a note that a record was
+(until it is saved or discarded). An account's own list also keeps what its
+balance still holds: of a bill split you deleted with your balances left as
+they were, the days and amounts, without its name, items or people; and of an
+income source or fixed monthly expense you removed, its name and emoji, with
+the days and amounts it had moved the account by. They go when you type
+another balance for that account, or clear it, or delete the account. KiraWise
+keeps a note that a record was
 deleted and when, under a random internal id, and nothing of its contents: it
 is what would let two devices agree, in a future version, that the record is
 gone. Clearing the app's data or uninstalling removes those notes too.</p>
@@ -731,7 +757,7 @@ before any of it leaves your phone.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: kirawise.app@gmail.com</p>
 
-<footer>KiraWise &middot; Effective 20 December 2026</footer>
+<footer>KiraWise &middot; Effective 25 December 2026</footer>
 
 </body>
 </html>
