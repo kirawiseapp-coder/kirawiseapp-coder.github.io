@@ -41,9 +41,11 @@ included. Version 1 has no internet permission and sends nothing; version
 
 <div class="lede">
   <p><strong>KiraWise does not collect what you enter. Your records, budgets,
-  goals, bill splits, receipt photos, the transfer screenshots you import, the
-  payment notifications you choose to have read and the reminders you set stay
-  on your phone and are not sent anywhere; the one exception, off unless you turn it on, is the currency and date of a receipt or an expense in a request for an exchange rate.</strong></p>
+  goals, bill splits, money lent and borrowed, receipt photos, the transfer
+  screenshots you import, the payment notifications you choose to have read and
+  the reminders you set stay on your phone and are not sent anywhere; the one
+  exception, off unless you turn it on, is the currency and date of a receipt
+  or an expense in a request for an exchange rate.</strong></p>
   <p>If you move to a new phone and have Android copy your apps' data across
   from the old one, your KiraWise data can go with it, from the one phone to
   the other (see Moving to a new phone). It is never part of a cloud
@@ -96,6 +98,19 @@ storage on your device, most of it in one database file:</p>
   in Add Item and you save it again. That goes when you do, or the next time
   you open Add Item after restarting KiraWise without that receipt in it; the days
   and amounts stay in the account's own list (see Deleting your data)</li>
+  <li>money you lend or borrow, if you record any: the person's name and a
+  note; each time money passed between you, how much, on which day, through
+  which of your accounts, a note, and whether it was lent, borrowed, paid back
+  or forgiven; and, if you set them, when it is to be paid back (on one day, or
+  so much a month, and what that was before you changed it), when you set that
+  and which of you is to pay, and when to remind you of it</li>
+  <li>a photo you attach to an expense, an income or a line of money lent or
+  borrowed: a smaller copy, kept with the record until you remove it, delete
+  the record or the period you chose for receipt photos ends (see Receipt
+  photos)</li>
+  <li>a photo you keep for a payment KiraWise noticed: a smaller copy, kept with
+  that payment until you have dealt with it, or until KiraWise first starts
+  after sixty days (see Receipt photos)</li>
   <li>for a bill split or an expense in another currency: the currency, its amounts in that
   currency, the exchange rate it was converted at and where that rate came
   from (the app's approximate rate, one you typed, or Bank Negara Malaysia's,
@@ -104,12 +119,6 @@ storage on your device, most of it in one database file:</p>
   <li>the receipt photo a split was scanned from: a smaller copy, kept with
   the split until you delete it or the period you chose for it ends (see
   Receipt photos)</li>
-  <li>a photo you attach to an expense or income: a smaller copy, kept with the
-  record until you remove it, delete the record or the period you chose for
-  receipt photos ends (see Receipt photos)</li>
-  <li>a photo you keep for a payment KiraWise noticed: a smaller copy, kept with
-  that payment until you have dealt with it, or until KiraWise first starts
-  after sixty days (see Receipt photos)</li>
   <li>for each transfer or payment screenshot you import: a fingerprint of
   its transaction reference, so that the same screenshot is not imported
   twice. It is a SHA-256 hash, kept in the reference's place and used only
@@ -184,21 +193,23 @@ storage on your device, most of it in one database file:</p>
 <p>Android keeps this storage private to the app. Other apps cannot read it.</p>
 <p>If you add a KiraWise widget to your home screen, it shows its figure there
 (how much this month has left, the timer and when it started, or the names and
-amounts of your quick spends), where anyone
-who can see your home screen can read it; remove the widget to stop that.
-Copying a bill split's summary puts on the phone's clipboard a line for each
-person with their share, labelled with the items they had (or with their name,
-if they had none or the bill is split evenly), and the bill's total; and, if
-you paid the bill and saved a way of being paid back other than a QR code,
-that one (the only
-one, or the one you pick): its name and number and the name on the account,
-or the link. KiraWise sends it nowhere; the phone, or a keyboard app, may keep
-it in a clipboard history (and some phones sync it to your other
-devices). Sharing a trip's summary hands Android's share sheet a text with the
-trip's name and dates, what each person on it spent, each friend who owed you
-and what they still owe (or that they have paid), what the trip came to, and,
-when someone owes you, a way of being paid back as above; it goes wherever
-you send it, and KiraWise sends it nowhere else.</p>
+amounts of your quick spends), where anyone who can see your home screen can
+read it; remove the widget to stop that. Copying a bill split's summary puts on
+the phone's clipboard a line for each person with their share, labelled with
+the items they had (or with their name, if they had none or the bill is split
+evenly), and the bill's total; and, if you paid the bill and saved a way of
+being paid back other than a QR code, that one (the only one, or the one you
+pick): its name and number and the name on the account, or the link. KiraWise
+sends it nowhere; the phone, or a keyboard app, may keep it in a clipboard
+history (and some phones sync it to your other devices). Sharing a trip's
+summary hands Android's share sheet a text with the trip's name and dates, what
+each person on it spent, each friend who owed you and what they still owe (or
+that they have paid), what the trip came to, and, when someone owes you, a way
+of being paid back as above. Reminding somebody to pay you back hands it a
+message in the same way: their name, what they still owe, how much you lent and
+how much has come back, when it was to be paid back if you set that, and, if
+you saved one, a way of being paid back. Either goes wherever you send it, and
+KiraWise sends it nowhere else.</p>
 
 <h2>Photos</h2>
 <p>If you choose a photo for an account, KiraWise opens the phone&rsquo;s own
@@ -207,8 +218,8 @@ KiraWise never receives access to the rest of your photo library, which is why
 it does not ask for a photos permission.</p>
 <p>The image you pick is cropped, resized to 512&times;512 pixels, and saved
 inside the app&rsquo;s private storage. It is not uploaded anywhere.</p>
-<p>A payment QR code you add under <strong>Settings &rarr; Getting paid
-back</strong> comes through the same picker. It is cropped, resized to
+<p>A payment QR code you add to an account, under <strong>Settings &rarr;
+Accounts</strong>, comes through the same picker. It is cropped, resized to
 1024&times;1024 pixels so a friend&rsquo;s phone can still scan it off your
 screen, read on your phone to check that it holds a code, and saved inside
 the app&rsquo;s private storage. It is not uploaded anywhere either.</p>
@@ -256,17 +267,23 @@ record (if you undo that deletion, it comes back with the record); and it is
 counted and deleted with your receipt photos in <strong>Settings &rarr; Receipt
 photos</strong>, under the same period if you chose one. The record itself
 stays when the photo goes. A backup you make includes it.</p>
+<p>A line of money you lent, borrowed or were paid back can have one photo too,
+kept, counted and deleted in the same way. Nothing on that sheet is kept as a
+draft, so a photo you had chosen is deleted if you close the sheet without
+saving; and it is deleted when you delete that line, or the person from the
+list.</p>
 <p>KiraWise's alert for a payment has two buttons that open the camera. A photo
 taken with "Scan to split" is a receipt's like any other, kept as described
 above. One taken with "Keep photo", before the payment is confirmed, is kept as
-a smaller copy with that payment. It goes on the record when you
-add the payment to your records, or on the receipt when you mark it as paid for
-others. It is deleted if you remove it, or if you deal with the payment in
-another way: put it away, mark it as moved between your accounts, as a friend
-paying you back or as already counted, skip it or take it off the list; and, if
-you do nothing, once sixty days have passed since the payment arrived: the
-first time KiraWise starts after that. Until then it is counted and deleted with your receipt photos, as the others are, and a
-backup does not include it.</p>
+a smaller copy with that payment. It goes on the record when you add the
+payment to your records, on the receipt when you mark it as paid for others, or
+on the line when you record it as money lent, borrowed or paid back. It is
+deleted if you remove it, or if you deal with the payment in another way: put
+it away, mark it as moved between your accounts, as a friend paying you back or
+as already counted, skip it or take it off the list; and, if you do nothing,
+once sixty days have passed since the payment arrived: the first time KiraWise
+starts after that. Until then it is counted and deleted with your receipt
+photos, as the others are, and a backup does not include it.</p>
 
 <h2>Transfer and payment screenshots</h2>
 <p>To record a transfer or a payment you made, or to mark that a friend has
@@ -340,22 +357,26 @@ tick on your saved receipts are marked as paid back, into the account you
 choose and at the time the notification arrived. That is all that reaches your
 records: nothing the notification said is copied into them, its amount and
 the sender's name included.</p>
+<p>When you record a payment as money lent, borrowed or paid back, what reaches
+your records is the amount, the day and the time it arrived, the account you
+choose, and the name and the note as they stand when you save, which KiraWise
+may have filled in from the notification for you to change.</p>
 <p>That text is kept only until you have dealt with the notification. When you
 add it to your records, file it into a Put away destination, mark it as a
-friend paying you back, mark it as already counted, skip it or take it off the
-list, its text is removed from the file. What stays is a note that it was
-dealt with: an identifier (made from the phone's user profile, which app it
-came from and the number Android knows that app by, and that app's own number
-and any tag for it), when it arrived, when you dealt with it and which of
-those you chose, and nothing of what the notification said. The note is
-removed the first time KiraWise is opened after ninety days. While KiraWise is
-running it also holds in memory, for up to a day, a scrambled fingerprint of a
-kept notification's app and words, only to recognise the same payment posted
-again; it is never written down. A notification you have not dealt with is
-removed once sixty days have passed since it arrived: the first time KiraWise
-is opened after that, or sooner if another payment notification is kept; and
-one that KiraWise finds it cannot use after all is removed the next time the
-app looks.</p>
+friend paying you back, record it as money lent, borrowed or paid back, mark it
+as already counted, skip it or take it off the list, its text is removed from
+the file. What stays is a note that it was dealt with: an identifier (made from
+the phone's user profile, which app it came from and the number Android knows
+that app by, and that app's own number and any tag for it), when it arrived,
+when you dealt with it and which of those you chose, and nothing of what the
+notification said. The note is removed the first time KiraWise is opened after
+ninety days. While KiraWise is running it also holds in memory, for up to a
+day, a scrambled fingerprint of a kept notification's app and words, only to
+recognise the same payment posted again; it is never written down. A
+notification you have not dealt with is removed once sixty days have passed
+since it arrived: the first time KiraWise is opened after that, or sooner if
+another payment notification is kept; and one that KiraWise finds it cannot use
+after all is removed the next time the app looks.</p>
 <p>When a payment notification is kept while KiraWise is not on your screen,
 KiraWise shows a notification of its own so that you know to go in and
 confirm it. It says only that a payment was noticed and how many are
@@ -404,19 +425,21 @@ KiraWise is not affiliated with or endorsed by Bank Negara Malaysia.</p>
 <p>You can turn it off at any time in Settings. The rates already saved with your splits and expenses stay as they are.</p>
 
 <h2>Reminders (optional, off until you set one)</h2>
-<p>You can ask KiraWise to remind you before a fixed bill falls due, and add
-reminders that are not bills, such as a credit card's or an instalment plan's
-due date: a name, the day of the month and, if you like, an amount. Reminders
-that are not bills are not counted in your budget.</p>
+<p>You can ask KiraWise to remind you before a fixed bill falls due or money
+lent or borrowed is to be paid back, and add reminders that are not bills, such
+as a credit card's or an instalment plan's due date: a name, the day of the
+month and, if you like, an amount. Reminders that are not bills are not counted
+in your budget.</p>
 <p>KiraWise works out on your phone when each reminder comes and what it says,
-for the months ahead, and hands that list to Android, which shows each one as
-a notification at its time. The list is kept in KiraWise's private storage on
+for the months ahead, and hands that list to Android, which shows each one as a
+notification at its time. The list is kept in KiraWise's private storage on
 your phone with the rest of its data, is not backed up by Android, and is not
 sent anywhere. A reminder shows the name, the due date and, if you gave one,
-the amount, so like any notification it can be read by anyone who can see
-your phone's screen. A bill is not reminded of in a month whose payment you
-have already recorded, and a reminder you mark as paid is not shown for that
-due date.</p>
+the amount (for money lent or borrowed, the person's name and what is still
+owed), so like any notification it can be read by anyone who can see your
+phone's screen. A bill is not reminded of in a month whose payment you have
+already recorded, and a reminder you mark as paid is not shown for that due
+date.</p>
 <p>For this KiraWise has two Android permissions. The first is also what lets
 it show the alert about a noticed payment (see Payment notifications); they
 are used for nothing else:</p>
@@ -719,21 +742,25 @@ cache</strong>, which leaves your data as it is.</p>
 <p>When you delete a record, what it said is removed from KiraWise. Some of it
 can still be elsewhere, for instance: in the latest AI change list's copy, if
 that list deleted the record (so that the list can be undone; it goes as "What
-KiraWise stores" says); in any file you exported or text you copied before,
-and the share sheet's copy of the last file shared (see Backups and exports
-you make yourself); and, for a bill split, or the share of one, that you
-delete, the names of its people, among the names kept for your next split, and
-what Add Item still held of it unsaved, if the app was closed on that page
-(until it is saved or discarded). An account's own list also keeps what its
-balance still holds: of a bill split you deleted with your balances left as
-they were, the days and amounts, without its name, items or people; and of an
-income source or fixed monthly expense you removed, its name and emoji, with
-the days and amounts it had moved the account by. They go when you type
-another balance for that account, or clear it, or delete the account. KiraWise
-keeps a note that a record was
-deleted and when, under a random internal id, and nothing of its contents: it
-is what would let two devices agree, in a future version, that the record is
-gone. Clearing the app's data or uninstalling removes those notes too.</p>
+KiraWise stores" says); in any file you exported or text you copied before, and
+the share sheet's copy of the last file shared (see Backups and exports you
+make yourself); and, for a bill split, or the share of one, that you delete,
+the names of its people, among the names kept for your next split, and what Add
+Item still held of it unsaved, if the app was closed on that page (until it is
+saved or discarded). An account's own list also keeps what its balance still
+holds: of a bill split you deleted with your balances left as they were, the
+days and amounts, without its name, items or people; of money lent or borrowed
+you deleted in the same way, the days and amounts, without the person's name or
+any note; and of an income source or fixed monthly expense you removed, its
+name and emoji, with the days and amounts it had moved the account by. They go
+when you type another balance for that account, or clear it, or delete the
+account. Interest that came with a repayment, and a forgiven sum you chose to
+count, are records of their own with the person's name on them: when you delete
+money lent or borrowed and leave your balances as they are, those stay until
+you delete them. KiraWise keeps a note that a record was deleted and when,
+under a random internal id, and nothing of its contents: it is what would let
+two devices agree, in a future version, that the record is gone. Clearing the
+app's data or uninstalling removes those notes too.</p>
 <p>Uninstalling removes the database, any account photos, any QR code
 pictures and the kept receipt photos with it, and the app's cache with
 whatever copy is left there. There
