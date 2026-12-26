@@ -34,7 +34,7 @@
 <body>
 
 <h1>KiraWise Privacy Policy</h1>
-<p class="date">Effective date: 25 December 2026</p>
+<p class="date">Effective date: 26 December 2026</p>
 <p>This policy covers every version of KiraWise, test builds on Google Play
 included. Version 1 has no internet permission and sends nothing; version
 2.0 and later go online only for what this policy describes.</p>
@@ -107,6 +107,9 @@ storage on your device, most of it in one database file:</p>
   <li>a photo you attach to an expense or income: a smaller copy, kept with the
   record until you remove it, delete the record or the period you chose for
   receipt photos ends (see Receipt photos)</li>
+  <li>a photo you keep for a payment KiraWise noticed: a smaller copy, kept with
+  that payment until you have dealt with it, or until KiraWise first starts
+  after sixty days (see Receipt photos)</li>
   <li>for each transfer or payment screenshot you import: a fingerprint of
   its transaction reference, so that the same screenshot is not imported
   twice. It is a SHA-256 hash, kept in the reference's place and used only
@@ -223,10 +226,11 @@ Android photo picker, and is handed that one image.</p>
 <p>The photo is read on your phone, to find the items and their prices. It is
 never uploaded. The image the camera or the picker handed over, and the copy
 made to read it, are deleted from the app's storage as soon as it has been
-read. If KiraWise is closed before then (Android may stop it while the camera
-or the picker is open, on a phone short of memory), what was left of them is
-deleted the next time KiraWise starts, or the next time you choose a picture
-or scan a receipt.</p>
+read. If Android closes KiraWise while the camera is open, on a phone short of
+memory, the photo you took is used the next time KiraWise starts, for the
+receipt or the payment you took it for, and then deleted in the same way.
+Anything else left by KiraWise being closed before then is deleted the next time
+it starts, or the next time you choose a picture or scan a receipt.</p>
 <p>KiraWise keeps a smaller copy of the photo, at most 1600 pixels on its
 longer side, made afresh from the picture so that it carries none of the
 details a camera may write into a photo, such as where it was taken. It is
@@ -252,6 +256,17 @@ record (if you undo that deletion, it comes back with the record); and it is
 counted and deleted with your receipt photos in <strong>Settings &rarr; Receipt
 photos</strong>, under the same period if you chose one. The record itself
 stays when the photo goes. A backup you make includes it.</p>
+<p>KiraWise's alert for a payment has two buttons that open the camera. A photo
+taken with "Scan to split" is a receipt's like any other, kept as described
+above. One taken with "Keep photo", before the payment is confirmed, is kept as
+a smaller copy with that payment. It goes on the record when you
+add the payment to your records, or on the receipt when you mark it as paid for
+others. It is deleted if you remove it, or if you deal with the payment in
+another way: put it away, mark it as moved between your accounts, as a friend
+paying you back or as already counted, skip it or take it off the list; and, if
+you do nothing, once sixty days have passed since the payment arrived: the
+first time KiraWise starts after that. Until then it is counted and deleted with your receipt photos, as the others are, and a
+backup does not include it.</p>
 
 <h2>Transfer and payment screenshots</h2>
 <p>To record a transfer or a payment you made, or to mark that a friend has
@@ -345,8 +360,12 @@ app looks.</p>
 KiraWise shows a notification of its own so that you know to go in and
 confirm it. It says only that a payment was noticed and how many are
 waiting: no amount, no name, nothing else of what the original notification
-said. It is on unless you switch it off on the page where you choose the
-apps, and it goes when you open KiraWise or when nothing is waiting.</p>
+said. For money you paid it has two buttons, to photograph the receipt and split
+it or to photograph it and keep the photo; each opens KiraWise and the phone's
+camera, and nothing is photographed until you do it. To know which payment
+they are for, KiraWise keeps the time your last one arrived, and nothing else
+of it, until the next takes its place. The notification is on unless you switch
+it off on the page where you choose the apps, and it goes when you open KiraWise or when nothing is waiting.</p>
 <p>For each app you choose, KiraWise also counts how many of its notifications
 it read, how many it kept, and how many it left out for each of the reasons
 above, and shows you those numbers beside the app. It records the numbers
@@ -757,7 +776,7 @@ before any of it leaves your phone.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: kirawise.app@gmail.com</p>
 
-<footer>KiraWise &middot; Effective 25 December 2026</footer>
+<footer>KiraWise &middot; Effective 26 December 2026</footer>
 
 </body>
 </html>
