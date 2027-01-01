@@ -34,14 +34,14 @@
 <body>
 
 <h1>KiraWise Privacy Policy</h1>
-<p class="date">Effective date: 31 December 2026</p>
+<p class="date">Effective date: 1 January 2027</p>
 <p>This policy covers every version of KiraWise, test builds on Google Play
 included. Version 1 has no internet permission and sends nothing; version
 2.0 and later go online only for what this policy describes.</p>
 
 <div class="lede">
   <p><strong>KiraWise does not collect what you enter. Your records, budgets,
-  goals, bill splits, money lent and borrowed, receipt photos, the transfer
+  goals, bill splits, money lent and borrowed, receipt photos, the
   screenshots you import, the payment notifications you choose to have read and
   the reminders you set stay on your phone and are not sent anywhere; the one
   exception, off unless you turn it on, is the currency and date of a receipt
@@ -119,13 +119,16 @@ storage on your device, most of it in one database file:</p>
   <li>the receipt photo a split was scanned from: a smaller copy, kept with
   the split until you delete it or the period you chose for it ends (see
   Receipt photos)</li>
-  <li>for each transfer or payment screenshot you import: a fingerprint of
-  its transaction reference, so that the same screenshot is not imported
-  twice. It is a SHA-256 hash, kept in the reference's place and used only
+  <li>for each transfer or payment screenshot you import, one of a single
+  order included: a fingerprint of its transaction reference or its order
+  number, so that the same screenshot is not imported twice. It is a SHA-256 hash, kept in the reference's place and used only
   to know the same screenshot again; the reference itself is not kept. It
   goes when the record
   the screenshot became is deleted, or when the friend it marked as paid is
   marked unpaid again or their split is deleted</li>
+  <li>if you record purchases from a screenshot of a pay-later service: the
+  account you put them on, to suggest it next time (the same one as for its
+  notifications, below)</li>
   <li>the ways you give friends to pay you back: a bank account number, a
   DuitNow ID (which may be a phone number or an IC number), an e-wallet
   number or a payment link, the name the account is under, and a picture of
@@ -314,6 +317,17 @@ as paid, it keeps the date and time the money came and nothing else of the
 screenshot. Either way the fingerprint above
 is kept. Account numbers, card digits, balances and the transaction reference
 shown on it are not kept.</p>
+<p>A screenshot of an order in a shopping app, of a list of orders, or of what
+you bought on a pay-later service can be read the same way, here or when you
+scan on Add Item. From a list, only the purchases you tick are recorded: what
+each is called, its amount and its day; and money you paid back to the service
+only if you record it as a transfer, with its amount and its day. No copy of a
+list is kept. One order picked here is kept as what was bought, or the shop's
+name, with its amount and its day. One scanned on Add Item is kept like a
+receipt: its items, their prices, the shop, and a smaller copy of the picture
+with whatever it shows, such as your address or the order's number (see Receipt
+photos). Apart from what is seen on such a copy, the number of an order is kept
+only as that fingerprint.</p>
 <p>The copy the picker made of the screenshot in the app's storage is deleted
 as soon as it has been read, with the copy made to read it; the screenshot in
 your gallery is not touched. If KiraWise is closed before then, what was left
@@ -365,8 +379,9 @@ one went (that destination, or the category you added it under) and any note you
 wrote for it, to suggest them next time; the names stay when you delete the
 record. For each app it also remembers the account you last added one of its
 payments to, and suggests that account for its next one; what was bought on the
-app's pay-later service is remembered apart from its other payments. All of it
-stays on your phone.</p>
+app's pay-later service is remembered apart from its other payments. Recording
+purchases from a screenshot of that service sets it too. All of it stays on your
+phone.</p>
 <p>When you mark money that came in as a friend paying you back, the shares you
 tick on your saved receipts are marked as paid back, into the account you
 choose and at the time the notification arrived. That is all that reaches your
@@ -818,7 +833,7 @@ before any of it leaves your phone.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: kirawise.app@gmail.com</p>
 
-<footer>KiraWise &middot; Effective 31 December 2026</footer>
+<footer>KiraWise &middot; Effective 1 January 2027</footer>
 
 </body>
 </html>
